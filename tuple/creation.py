@@ -1,0 +1,10 @@
+t=()
+t1=tuple()
+t2=1,2,3,4,5
+t3=eval(input("Enter any Tuple: "))
+t4=tuple([10,20,30,40,50])
+print(t)
+print(t1)
+print(t2)
+print(t3)
+print(t4)

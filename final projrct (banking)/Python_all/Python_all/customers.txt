@@ -1,0 +1,5 @@
+123456700002,punam,punam@gmail.com,9849049059,current,11000.0,ajay123@
+123456711246,Kaushal Upreti,kaushall205@gmail.com,9746814316,current,1901.0,kaushal@123
+123456718061,ryzen,sanjay@gmail.com,9876452354,london,0,sanjay@123
+123456741023,abc,abc@gmail.com,9812345678,savings,0,ajay123@
+123456736564,punam,punam@gmail.com,9849017251,savings,0,punam@123

@@ -1,0 +1,2 @@
+CUST3956,123456794841,fjjf,jfnfj@gmail.com,9856745214,current,0,password@123
+CUST5606,123456748440,ewfmkem,kvk@gmail.com,9632584715,current,0,password@1234

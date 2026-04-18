@@ -1,0 +1,4 @@
+123456700001,customer1,c11@gmail.com,Current,1107500.0,1234
+123456700002,customer2,customer2@gmail.com,Saving,3000.0,customer2
+123456700003,customer3,c3@gamil.com,Saving,4000.0,1234
+123456772196,customer4,customer4@gmail.com,Saving,0,1234

@@ -1,0 +1,5 @@
+print(complex(10.5))
+print(complex(True))
+# print(complex('Lbef college'))
+print(complex('17'))
+print(complex('16.5'))

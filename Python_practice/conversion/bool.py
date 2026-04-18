@@ -1,0 +1,7 @@
+print(bool(10.5))
+print(bool(0))
+print(bool('Lbef college'))
+print(bool(''))
+print(bool('2+5j'))
+print(bool('0+0j'))
+print(bool('  '))

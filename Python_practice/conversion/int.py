@@ -1,0 +1,5 @@
+print(int(10.5))
+print(int(True))
+print(int('Lbef college'))
+print(int('17'))
+print(int('16.5'))

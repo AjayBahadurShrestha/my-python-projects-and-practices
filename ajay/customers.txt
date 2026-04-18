@@ -1,0 +1,1 @@
+CUST1092,123456756109,ajay,ajay@gmail.com,9761881222,savings,10000.0,ajay@123

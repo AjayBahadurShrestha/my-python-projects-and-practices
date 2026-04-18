@@ -1,0 +1,5 @@
+print(float(10.5))
+print(float(True))
+# print(float('Lbef college'))
+print(float('17'))
+print(float('16.5'))
