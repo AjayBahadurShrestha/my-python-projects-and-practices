@@ -1,0 +1,2 @@
+CUST4444,123456789534,Rijan,Rijan@gmail.com,9849017453,savings,0,rijan@123
+CUST8989,123456795459,ajay,ajay@gmail.com,9761881222,savings,0,ajay@123
